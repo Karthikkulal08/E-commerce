@@ -1,0 +1,28 @@
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: black;
+  
+}
+
+.navbar-links{
+  display: flex;
+  gap: 20px;
+  padding: 0px;
+  margin: 0px;
+}
+.navbar-links li{
+  text-decoration: none;
+  list-style: none;
+}
+
+.logo{
+  color:white;
+  font-weight: bold;
+  font-size: large;
+}
+
+.nav-links{
+  color:white;
+}
